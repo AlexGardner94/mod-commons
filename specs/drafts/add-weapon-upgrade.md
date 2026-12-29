@@ -1,8 +1,9 @@
 # Add a weapon upgrade to a unit
 
 - Version: draft
-- Tested on: Land Raider project, offline tests for game build 7153.120364 with a simulated partner.
-- Result: Land Raider's main and roof upgrades worked in either purchase order after cancellation and retry. Simulated partner choices stayed available and survived cleanup. A two-mod skirmish, actual charges, refunds and firing remain unverified.
+- Tested on: Land Raider development builds in single-player skirmishes on 7153.120364. Both upgrades came from Land Raider.
+- In game: Tanks kept the roof weapon through a variant change. The reverse order also worked. Each observed purchase cost 100 Requisition and 20 Power. A later build required a restart after battle.
+- Offline: Cancellation, retry and cleanup with a simulated partner passed. Two independent upgrade mods, in-game refunds and firing both purchased weapons together remain unverified.
 
 ## Rules
 
